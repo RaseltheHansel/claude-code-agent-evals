@@ -3,7 +3,12 @@ description: Run the whole agent lifecycle in one go - design or audit, test, tr
 argument-hint: <agent-name> [job description, if the agent doesn't exist yet]
 ---
 
-**If no arguments were given:** list the agents in `.claude/agents/` and ask: improve one of these, or describe a new job? Don't guess. Wait for the answer, then continue.
+**If no arguments were given, pick the target yourself (don't ask):**
+- Agents exist in `.claude/agents/` → pick the one with the fewest cases in `evals/`, or the lowest last score in its error log. Say which and why in one line.
+- No agents → read `CLAUDE.md`, `AGENTS.md`, `README.md` and the last 20 commit messages. Pick the ONE read-only agent that would help this repo most (name + one-sentence job, with the reason) and start at Stage 1. The Stage 1 [approve] gate is where the human can change it.
+
+Show progress as one line per stage, in this form:
+`[3/8] Tests · wrote 3 cases (1 trap, 1 refuse) · approve?`
 
 Full lifecycle for: $ARGUMENTS
 

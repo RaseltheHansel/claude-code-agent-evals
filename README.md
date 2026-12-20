@@ -27,7 +27,8 @@ Design → Audit → Tests → Baseline → Trace → Improve → Harden → Tri
 
 | Command | What it does |
 |---|---|
-| `/agent:allwork <agent or job>` | Full lifecycle, end to end |
+| `/agent:allwork [agent or job]` | Full lifecycle, end to end. Type it alone and it picks the target itself |
+| `/agent:workall` | Same as allwork |
 | `/agent:new <job>` | Design an agent, audit it, write 3 tests, run a baseline |
 | `/agent:audit <agent>` | Review an agent or skill file before testing |
 | `/agent:cases <agent> [n]` | Write harder tests aimed at weak spots |
