@@ -11,7 +11,13 @@ claude plugin marketplace add RaseltheHansel/agent-kit
 claude plugin install agent@agent-kit
 ```
 
-Update later: `claude plugin marketplace update agent-kit && claude plugin update agent@agent-kit`
+## Updating
+
+```bash
+claude plugin marketplace update agent-kit && claude plugin update agent@agent-kit
+```
+
+See what changed in [CHANGELOG.md](CHANGELOG.md). To hear about new versions, click **Watch → Custom → Releases** on this repo.
 
 ## One command
 

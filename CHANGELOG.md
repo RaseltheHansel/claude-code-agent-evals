@@ -1,0 +1,34 @@
+# Changelog
+
+Update with:
+```bash
+claude plugin marketplace update agent-kit && claude plugin update agent@agent-kit
+```
+
+## 0.4.1
+- Result cache key now includes the model, so switching models (e.g. Opus to Sonnet) reruns cases instead of reusing old results.
+- `/agent:improve` results table shows which model each score came from.
+
+## 0.4.0
+- `/agent:allwork` with no arguments picks its own target: the weakest existing agent, or the most useful new agent for the repo.
+- One progress line per stage, e.g. `[3/8] Tests · wrote 3 cases · approve?`
+- New `/agent:workall`, same as `/agent:allwork`.
+
+## 0.3.2
+- Fix: no `/agent:` commands loaded on macOS. `commands/skill.md` was read as a `SKILL.md`. Renamed `/agent:skill` to `/agent:capture`.
+
+## 0.3.1
+- Every command asks for what it needs when run with no arguments, instead of guessing.
+
+## 0.3.0
+- Renamed to `agent-kit`; commands are now short: `/agent:<name>`.
+- New `/agent:allwork`: full lifecycle (Design → Audit → Tests → Baseline → Trace → Improve → Harden → Trim) with approval gates.
+- Result cache: unchanged cases are not rerun. Uncached cases run in parallel.
+- Word budgets on every agent's output; grader, tracer and auditor run on Sonnet; shorter descriptions.
+- MIT license.
+
+## 0.2.0
+- Added architect, auditor, case-writer, tracer, verifier and skill-writer agents, plus the design principles skill.
+
+## 0.1.0
+- First version: grade, debug, improve loop with an error log.
