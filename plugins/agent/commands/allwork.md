@@ -3,6 +3,8 @@ description: Run the whole agent lifecycle in one go - design or audit, test, tr
 argument-hint: <agent-name> [job description, if the agent doesn't exist yet]
 ---
 
+**If no arguments were given:** list the agents in `.claude/agents/` and ask: improve one of these, or describe a new job? Don't guess. Wait for the answer, then continue.
+
 Full lifecycle for: $ARGUMENTS
 
 Work through the stages in order. Skip a stage whose "done when" is already true. Stop and ask the human at every **[approve]**. Keep each stage's report to a few lines; write details to `evals/<agent>/error-log.md`, not the chat.

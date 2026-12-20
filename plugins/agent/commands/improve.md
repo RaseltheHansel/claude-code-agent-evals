@@ -3,6 +3,8 @@ description: Eval loop for one agent - run cases (cached), grade, debug, one fix
 argument-hint: <agent-name>
 ---
 
+**If no arguments were given:** list the agents in `.claude/agents/` that have cases in `evals/`, and ask which one to improve. Don't guess. Wait for the answer, then continue.
+
 Improve `$ARGUMENTS`. Agent: `.claude/agents/$ARGUMENTS.md`. Cases: `evals/$ARGUMENTS/case-*.md`. Error log: `evals/$ARGUMENTS/error-log.md`. Cache: `evals/$ARGUMENTS/.cache/`.
 
 ## Rules

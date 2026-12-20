@@ -3,6 +3,8 @@ description: Write harder eval cases for an agent, targeting its weak spots.
 argument-hint: <agent-name> [number of cases]
 ---
 
+**If no arguments were given:** list the agents in `.claude/agents/` with how many cases each has in `evals/`, and ask which one (and how many cases, default 3). Don't guess. Wait for the answer, then continue.
+
 Add harder eval cases for: $ARGUMENTS (default 3 cases).
 
 1. Read `.claude/agents/<agent>.md`, the existing `evals/<agent>/case-*.md` (titles and traps only) and `evals/<agent>/error-log.md`.

@@ -3,6 +3,8 @@ description: Turn a repeated task, playbook or set of corrections into a reusabl
 argument-hint: <task> [paths to source docs]
 ---
 
+**If no arguments were given:** ask which repeated task to turn into a skill, and whether there are docs or past conversations to learn from. Don't guess. Wait for the answer, then continue.
+
 Capture a skill for: $ARGUMENTS
 
 1. Gather sources: the paths given, plus any corrections the human made in this conversation about this task.

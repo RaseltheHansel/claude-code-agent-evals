@@ -3,6 +3,8 @@ description: Run an agent once with a run log, then review HOW it worked - skipp
 argument-hint: <agent-name> <case file or task>
 ---
 
+**If no arguments were given:** list the agents in `.claude/agents/`, ask which one, then list its cases in `evals/<agent>/` and ask which case or task. Don't guess. Wait for the answer, then continue.
+
 Trace review for: $ARGUMENTS
 
 1. Run the agent on the given case (prompt section only) or task. Add to its instructions: "At the end, add a **Run log**: every tool call in order, with tool, input, one-line result and why you made it."

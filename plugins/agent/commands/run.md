@@ -3,6 +3,8 @@ description: Run a tested agent on many inputs in parallel, verify every output,
 argument-hint: <agent-name> <file with one input per line or per section>
 ---
 
+**If no arguments were given:** list the agents in `.claude/agents/`, ask which one, then ask for the inputs (a file path, or paste them). Don't guess. Wait for the answer, then continue.
+
 Parallel run: $ARGUMENTS
 
 ## Gate (stop if any fails)

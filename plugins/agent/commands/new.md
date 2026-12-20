@@ -3,6 +3,8 @@ description: Create a new agent end to end - design it, audit it, write its firs
 argument-hint: <what the agent should do>
 ---
 
+**If no arguments were given:** ask what job the new agent should do, in one or two sentences. Don't guess. Wait for the answer, then continue.
+
 Create a new agent for this job: $ARGUMENTS
 
 1. **Design:** launch `agent:architect` with the job and any relevant repo docs. Show the human the draft agent file, tool choices and open questions.
