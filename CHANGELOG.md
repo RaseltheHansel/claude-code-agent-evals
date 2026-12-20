@@ -5,6 +5,9 @@ Update with:
 claude plugin marketplace update mega-cooking-agents && claude plugin update agent@mega-cooking-agents
 ```
 
+## 0.5.1
+- Removed `/agent:workall`. Use `/agent:allwork`.
+
 ## 0.5.0
 - Renamed the repo and marketplace to `mega-cooking-agents`. Commands stay `/agent:...`.
 - Already installed? Remove the old marketplace and add the new one:
