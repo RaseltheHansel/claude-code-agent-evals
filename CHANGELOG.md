@@ -2,8 +2,13 @@
 
 Update with:
 ```bash
-claude plugin marketplace update agent-kit && claude plugin update agent@agent-kit
+claude plugin marketplace update mega-cooking-agents && claude plugin update agent@mega-cooking-agents
 ```
+
+## 0.5.0
+- Renamed the repo and marketplace to `mega-cooking-agents`. Commands stay `/agent:...`.
+- Already installed? Remove the old marketplace and add the new one:
+  `claude plugin marketplace remove agent-kit && claude plugin marketplace add RaseltheHansel/mega-cooking-agents && claude plugin install agent@mega-cooking-agents`
 
 ## 0.4.1
 - Result cache key now includes the model, so switching models (e.g. Opus to Sonnet) reruns cases instead of reusing old results.

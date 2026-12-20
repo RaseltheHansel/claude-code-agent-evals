@@ -1,4 +1,4 @@
-# agent-kit
+# Mega Cooking Agents
 
 A Claude Code plugin that builds, tests, debugs and improves your agents. It works in any repo.
 
@@ -7,14 +7,14 @@ The loop: **run cases → grade → debug (error log) → one fix → rerun all*
 ## Install
 
 ```bash
-claude plugin marketplace add RaseltheHansel/agent-kit
-claude plugin install agent@agent-kit
+claude plugin marketplace add RaseltheHansel/mega-cooking-agents
+claude plugin install agent@mega-cooking-agents
 ```
 
 ## Updating
 
 ```bash
-claude plugin marketplace update agent-kit && claude plugin update agent@agent-kit
+claude plugin marketplace update mega-cooking-agents && claude plugin update agent@mega-cooking-agents
 ```
 
 See what changed in [CHANGELOG.md](CHANGELOG.md). To hear about new versions, click **Watch → Custom → Releases** on this repo.

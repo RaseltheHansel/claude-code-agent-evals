@@ -1,5 +1,5 @@
 {
-  "name": "agent-kit",
+  "name": "mega-cooking-agents",
   "description": "Build, test, debug and improve Claude Code agents.",
   "owner": { "name": "RaseltheHansel" },
   "plugins": [
