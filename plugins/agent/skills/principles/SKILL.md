@@ -1,6 +1,6 @@
 ---
-name: agent-design-principles
-description: Principles for designing, testing and scaling Claude Code agents and skills (narrow job, least-privilege tools, fixed output, evals before trust, human approval gates). Load before creating, reviewing or improving any agent or skill file.
+name: principles
+description: Rules for designing, testing and scaling agents and skills. Load before creating, reviewing or improving one.
 ---
 
 # Agent design principles

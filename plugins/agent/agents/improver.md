@@ -1,6 +1,6 @@
 ---
-name: prompt-improver
-description: Proposes ONE small change to an agent file, either to fix a diagnosed failure or to cut tokens without losing quality. Returns a diff and its reasoning; never applies it. Use inside the improve-agent loop.
+name: improver
+description: Proposes ONE small diff to an agent file: a fix for a diagnosed failure, or a token trim. Never applies it.
 tools: Read
 model: inherit
 ---
@@ -33,3 +33,8 @@ You improve agent instructions the way a careful engineer edits code: one change
 - old line
 + new line
 ```
+
+## Token rules
+- Output at most ~200 words unless a file you return needs more. No preamble, no restating the input, no praise.
+- Report only what matters: failures, findings and changes. Don't list items that passed unless the format asks for them.
+- Read only the files and sections you need.

@@ -1,0 +1,8 @@
+{
+  "name": "agent",
+  "version": "0.3.0",
+  "description": "Build, test, debug and improve Claude Code agents. One command runs it all: /agent:allwork. Cached evals, token budgets, human approves every change.",
+  "author": { "name": "RaseltheHansel" },
+  "license": "MIT",
+  "keywords": ["evals", "agents", "prompt-engineering", "error-log", "cache"]
+}

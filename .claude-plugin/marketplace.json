@@ -1,14 +1,12 @@
 {
-  "name": "agent-improver",
-  "description": "Eval, grade, debug and improve loop for Claude Code agents.",
-  "owner": {
-    "name": "agent-improver maintainers"
-  },
+  "name": "agent-kit",
+  "description": "Build, test, debug and improve Claude Code agents.",
+  "owner": { "name": "RaseltheHansel" },
   "plugins": [
     {
-      "name": "agent-improver",
-      "source": "./plugins/agent-improver",
-      "description": "Eval, grade, debug and improve loop for your Claude Code agents."
+      "name": "agent",
+      "source": "./plugins/agent",
+      "description": "Agent eval loop: design, test, grade, debug, improve, trim. Run it all with /agent:allwork."
     }
   ]
 }
