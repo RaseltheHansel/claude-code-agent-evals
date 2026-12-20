@@ -33,7 +33,7 @@ Design → Audit → Tests → Baseline → Trace → Improve → Harden → Tri
 | `/agent:cases <agent> [n]` | Write harder tests aimed at weak spots |
 | `/agent:improve <agent>` | Grade → debug → one fix or trim → rerun all (max 3 rounds) |
 | `/agent:trace <agent> <case>` | Run once with a log; find skipped steps and waste |
-| `/agent:skill <task>` | Turn a repeated task into a SKILL.md |
+| `/agent:capture <task>` | Turn a repeated task into a SKILL.md |
 | `/agent:run <agent> <inputs>` | Run a tested agent on many inputs, verify each output |
 
 ## Agents
