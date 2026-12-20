@@ -1,6 +1,6 @@
 {
   "name": "agent-improver",
-  "version": "0.1.0",
-  "description": "Eval loop for Claude Code agents: run test cases, grade against answer keys, debug root causes into an error log, propose one fix or token trim at a time, rerun everything. Human approves every change.",
+  "version": "0.2.0",
+  "description": "Build, test, debug and scale Claude Code agents: design agents, write eval cases, grade, read traces, debug root causes into an error log, improve one change at a time, verify outputs and run in parallel. Human approves every change.",
   "keywords": ["evals", "agents", "prompt-engineering", "error-log"]
 }
