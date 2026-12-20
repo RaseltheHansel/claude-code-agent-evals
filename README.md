@@ -43,7 +43,7 @@ Design → Audit → Tests → Baseline → Trace → Improve → Harden → Tri
 
 ## Tokens and cache
 
-- **Result cache:** each case result is stored under `evals/<agent>/.cache/`, keyed by a hash of the agent file + the case. Unchanged cases are not rerun.
+- **Result cache:** each case result is stored under `evals/<agent>/.cache/`, keyed by a hash of the model + the agent file + the case. Unchanged cases are not rerun.
 - **Parallel:** uncached cases run at the same time.
 - **Word budgets:** every agent has a fixed output limit (grader 120 words, debugger 150, improver 200…).
 - **Cheaper reviewers:** grader, tracer and auditor run on Sonnet.

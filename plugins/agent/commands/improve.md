@@ -16,16 +16,18 @@ Improve `$ARGUMENTS`. Agent: `.claude/agents/$ARGUMENTS.md`. Cases: `evals/$ARGU
 - Never weaken safety rules.
 
 ## Result cache (saves the most tokens)
+First find the MODEL the agent will run on: its `model:` frontmatter line; if that is `inherit` or missing, your own current model ID (e.g. `claude-opus-5-5`). Use the full ID, not an alias.
+
 Before running a case, compute its key:
-`shasum -a 256 .claude/agents/$ARGUMENTS.md <case-file> | shasum -a 256 | cut -c1-16`
+`{ echo "<MODEL>"; cat .claude/agents/$ARGUMENTS.md <case-file>; } | shasum -a 256 | cut -c1-16`
 - If `evals/$ARGUMENTS/.cache/<case-name>-<key>.md` exists, reuse its output and grade. Don't rerun.
-- Otherwise run, grade, and save the output + grade + tokens there.
-The key changes whenever the agent file or the case changes, so the cache is never stale. Offer once to add `evals/*/.cache/` to `.gitignore`.
+- Otherwise run, grade, and save the model + output + grade + tokens there.
+The key changes whenever the model, the agent file or the case changes, so the cache is never stale. Show the model in the results table. Offer once to add `evals/*/.cache/` to `.gitignore`.
 
 ## Round
 1. **Run** each uncached case: launch `$ARGUMENTS` on the prompt part. Launch independent cases in parallel. Record output and tokens.
 2. **Grade** each with `agent:grader`.
-3. **Table:** case · score · critical failure · tokens · cached?
+3. **Table:** case · model · score · critical failure · tokens · cached?
 4. Any case below 2 or with a miss → `agent:debugger` on the worst case, then `agent:improver` in fix mode.
    All pass → `agent:improver` in trim mode.
 5. Show scores, root cause and the diff. Ask: apply?
