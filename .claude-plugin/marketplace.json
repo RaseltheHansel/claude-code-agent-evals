@@ -1,12 +1,14 @@
 {
   "name": "mega-cooking-agents",
-  "description": "Build, test, debug and improve Claude Code agents.",
-  "owner": { "name": "RaseltheHansel" },
+  "description": "Mega Cooking Agents: build, test and self-improve Claude Code agents.",
+  "owner": {
+    "name": "RaseltheHansel"
+  },
   "plugins": [
     {
       "name": "agent",
       "source": "./plugins/agent",
-      "description": "Agent eval loop: design, test, grade, debug, improve, trim. Run it all with /agent:allwork."
+      "description": "Mega Cooking Agents: the self-improving agent loop. Design, test, grade, debug, improve, trim. Run it all with /agent:allwork."
     }
   ]
 }

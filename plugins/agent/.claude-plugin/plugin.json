@@ -1,8 +1,20 @@
 {
   "name": "agent",
-  "version": "0.5.1",
-  "description": "Build, test, debug and improve Claude Code agents. One command runs it all: /agent:allwork. Cached evals, token budgets, human approves every change.",
-  "author": { "name": "RaseltheHansel" },
+  "version": "0.5.2",
+  "description": "Mega Cooking Agents: build, test, debug and self-improve your Claude Code agents. One command runs the whole loop: /agent:allwork. Cached evals, token budgets, human approves every change.",
+  "author": {
+    "name": "RaseltheHansel"
+  },
   "license": "MIT",
-  "keywords": ["evals", "agents", "prompt-engineering", "error-log", "cache"]
+  "keywords": [
+    "claude-code",
+    "agents",
+    "ai-agents",
+    "evals",
+    "llm-evals",
+    "prompt-engineering",
+    "self-improving",
+    "error-log",
+    "cache"
+  ]
 }

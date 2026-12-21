@@ -5,6 +5,9 @@ Update with:
 claude plugin marketplace update mega-cooking-agents && claude plugin update agent@mega-cooking-agents
 ```
 
+## 0.5.2
+- "Mega Cooking Agents" now shows in the `/plugin` menu and README tagline.
+
 ## 0.5.1
 - Removed `/agent:workall`. Use `/agent:allwork`.
 

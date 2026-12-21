@@ -1,6 +1,6 @@
 # Mega Cooking Agents
 
-A Claude Code plugin that builds, tests, debugs and improves your agents. It works in any repo.
+**Cook, taste and improve your AI agents.** A Claude Code plugin that builds, tests, debugs and self-improves your agents with evals, an error log and one command: `/agent:allwork`. Works in any repo.
 
 The loop: **run cases → grade → debug (error log) → one fix → rerun all**. A human approves every change.
 
