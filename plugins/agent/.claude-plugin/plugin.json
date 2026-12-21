@@ -1,6 +1,6 @@
 {
   "name": "agent",
-  "version": "0.5.2",
+  "version": "0.5.3",
   "description": "Mega Cooking Agents: build, test, debug and self-improve your Claude Code agents. One command runs the whole loop: /agent:allwork. Cached evals, token budgets, human approves every change.",
   "author": {
     "name": "RaseltheHansel"
@@ -16,5 +16,7 @@
     "self-improving",
     "error-log",
     "cache"
-  ]
+  ],
+  "repository": "https://github.com/RaseltheHansel/claude-code-agent-evals",
+  "homepage": "https://github.com/RaseltheHansel/claude-code-agent-evals"
 }
