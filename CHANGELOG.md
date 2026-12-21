@@ -5,6 +5,9 @@ Update with:
 claude plugin marketplace update mega-cooking-agents && claude plugin update agent@mega-cooking-agents
 ```
 
+## 0.6.0
+- Added a real demo: `examples/commit-checker`. Baseline, debug, one fix, rerun. Case 02 went from 0/3 to 2/3 with no regressions.
+
 ## 0.5.3
 - GitHub repo renamed to `claude-code-agent-evals` so it's easier to find. The name stays Mega Cooking Agents, the marketplace stays `mega-cooking-agents`, commands stay `/agent:...`.
 - Already installed? `claude plugin marketplace remove mega-cooking-agents && claude plugin marketplace add RaseltheHansel/claude-code-agent-evals && claude plugin install agent@mega-cooking-agents`
