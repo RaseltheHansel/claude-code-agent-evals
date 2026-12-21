@@ -7,7 +7,7 @@ The loop: **run cases → grade → debug (error log) → one fix → rerun all*
 ## Install
 
 ```bash
-claude plugin marketplace add RaseltheHansel/claude-code-agent-evals
+claude plugin marketplace add RaseltheHansel/mega-cooking-agents
 claude plugin install agent@mega-cooking-agents
 ```
 

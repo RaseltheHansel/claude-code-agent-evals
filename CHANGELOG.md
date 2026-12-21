@@ -5,6 +5,9 @@ Update with:
 claude plugin marketplace update mega-cooking-agents && claude plugin update agent@mega-cooking-agents
 ```
 
+## 0.7.1
+- Repo renamed back to `mega-cooking-agents`. Old links redirect. Install: `claude plugin marketplace add RaseltheHansel/mega-cooking-agents`
+
 ## 0.7.0
 Fixes from the demo run, plus speed.
 - **Fix:** the improver can list files (Glob) and gets exact case paths, so it checks its change against every case.
@@ -19,7 +22,7 @@ Fixes from the demo run, plus speed.
 
 ## 0.5.3
 - GitHub repo renamed to `claude-code-agent-evals` so it's easier to find. The name stays Mega Cooking Agents, the marketplace stays `mega-cooking-agents`, commands stay `/agent:...`.
-- Already installed? `claude plugin marketplace remove mega-cooking-agents && claude plugin marketplace add RaseltheHansel/claude-code-agent-evals && claude plugin install agent@mega-cooking-agents`
+- Already installed? `claude plugin marketplace remove mega-cooking-agents && claude plugin marketplace add RaseltheHansel/mega-cooking-agents && claude plugin install agent@mega-cooking-agents`
 
 ## 0.5.2
 - "Mega Cooking Agents" now shows in the `/plugin` menu and README tagline.
