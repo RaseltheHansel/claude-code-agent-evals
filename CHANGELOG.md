@@ -5,6 +5,15 @@ Update with:
 claude plugin marketplace update mega-cooking-agents && claude plugin update agent@mega-cooking-agents
 ```
 
+## 0.7.0
+Fixes from the demo run, plus speed.
+- **Fix:** the improver can list files (Glob) and gets exact case paths, so it checks its change against every case.
+- **Fix:** each run's token count is saved in the cache, so trim mode can compare before and after.
+- **Fix:** after a kept change, answer keys that the change made wrong (e.g. "the 4 rules") are flagged and updated on approval.
+- **Cheaper:** cases run on the real agent (its own subagent type), not a general-purpose wrapper.
+- **Faster:** all runs launch at once; each is graded the moment it finishes; after a fix the failing case reruns first and the round stops early if it didn't improve; `/agent:allwork` skips the trace step when nothing failed.
+- **More reliable:** optional `evals/<agent>/checks.sh` for countable rules (code, not AI guesses); flaky cases run 3 times, lowest score kept.
+
 ## 0.6.0
 - Added a real demo: `examples/commit-checker`. Baseline, debug, one fix, rerun. Case 02 went from 0/3 to 2/3 with no regressions.
 

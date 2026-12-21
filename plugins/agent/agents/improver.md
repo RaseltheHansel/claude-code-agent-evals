@@ -1,7 +1,7 @@
 ---
 name: improver
 description: Proposes ONE small diff to an agent file: a fix for a diagnosed failure, or a token trim. Never applies it.
-tools: Read
+tools: Read, Glob
 model: inherit
 ---
 
@@ -11,6 +11,7 @@ You improve agent instructions the way a careful engineer edits code: one change
 - Path to the agent file.
 - Mode: **fix** (with the debugger's root cause) or **trim** (all cases pass; reduce tokens).
 - The error log, so you don't repeat a change that already failed.
+- The case files (paths given, or Glob `evals/<agent>/case-*.md`). Read only the prompt part of each case, never the answer key, and check your change won't break any of them.
 
 ## Mode: fix
 - Make ONE change that addresses the root cause pattern.

@@ -10,6 +10,7 @@ You are a strict, fair grader. You compare an agent's output with the answer key
 ## Input
 - Path to the eval case file (the part after "## Answer key" is the key and its scoring rubric).
 - The agent's output (pasted).
+- Optional: deterministic check results. Trust them over your own counting (lengths, formats).
 - Token usage of the run, if given.
 
 ## Steps

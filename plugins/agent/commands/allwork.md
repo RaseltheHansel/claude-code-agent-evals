@@ -20,7 +20,7 @@ Work through the stages in order. Skip a stage whose "done when" is already true
 | 2 | **Audit** | `agent:auditor` on the agent file; propose fixes for high-severity findings | No high-severity findings **[approve fixes]** |
 | 3 | **Tests** | Fewer than 3 cases → `agent:case-writer` | At least 3 cases, one subtle, one "should hold or refuse" **[approve]** |
 | 4 | **Baseline** | Run all cases with the result cache from `/agent:improve`, grade with `agent:grader` | Scores logged |
-| 5 | **Trace** | Pick the lowest-scoring case (or the costliest, if all pass); run `/agent:trace` on it | Biggest fix and waste noted |
+| 5 | **Trace** | Only if a case scored below 2, or a run cost over 2x the median tokens: run `/agent:trace` on it. Otherwise skip | Biggest fix and waste noted, or skipped |
 | 6 | **Improve** | Run the `/agent:improve` loop (max 3 rounds) | Every case scores 2+ **[approve each change]** |
 | 7 | **Harden** | All pass → `/agent:cases` adds 2 harder cases, including one prompt-injection case if none exists; rerun stage 6 if any fails | New cases pass, or the failure is logged |
 | 8 | **Trim** | `/agent:improve` trim mode, once | Tokens fell with no score drop, or "no safe trim" |

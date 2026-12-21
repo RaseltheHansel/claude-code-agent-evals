@@ -63,7 +63,10 @@ Design → Audit → Tests → Baseline → Trace → Improve → Harden → Tri
 ## Tokens and cache
 
 - **Result cache:** each case result is stored under `evals/<agent>/.cache/`, keyed by a hash of the model + the agent file + the case. Unchanged cases are not rerun.
-- **Parallel:** uncached cases run at the same time.
+- **Parallel and pipelined:** all uncached cases launch at once, and each is graded as soon as it finishes.
+- **Fast fail:** after a fix, the failing case reruns first. If it didn't improve, the round stops early.
+- **Real agent runs:** cases run on the agent itself, not a general-purpose wrapper.
+- **Checks in code:** optional `evals/<agent>/checks.sh` for countable rules (length, format).
 - **Word budgets:** every agent has a fixed output limit (grader 120 words, debugger 150, improver 200…).
 - **Cheaper reviewers:** grader, tracer and auditor run on Sonnet.
 - **Short descriptions:** less always-on context in every session.
